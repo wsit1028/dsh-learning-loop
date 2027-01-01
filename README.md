@@ -12,7 +12,7 @@ A DeepSeek Harness bundle for structured long-term memory, reusable skills, stag
 
 ### Install from npm
 
-When published, the package is `dsh-learning-loop` on npm (<https://www.npmjs.com/package/dsh-learning-loop>). Install the release with the DSH CLI:
+The package is published on npm as `dsh-learning-loop` (<https://www.npmjs.com/package/dsh-learning-loop>). Install the release with the DSH CLI:
 
 ```sh
 dsh plugin --profile desktop add dsh-learning-loop

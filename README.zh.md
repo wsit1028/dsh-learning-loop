@@ -12,7 +12,7 @@ DeepSeek Harness bundle：结构化长期记忆、可复用技能、后台学习
 
 ### 从 npm 安装
 
-发布后，该包在 npm 上的名称为 `dsh-learning-loop`（<https://www.npmjs.com/package/dsh-learning-loop>）。使用 DSH CLI 安装：
+该包已发布到 npm：`dsh-learning-loop`（<https://www.npmjs.com/package/dsh-learning-loop>）。使用 DSH CLI 安装：
 
 ```sh
 dsh plugin --profile desktop add dsh-learning-loop
