@@ -1,0 +1,4 @@
+- insert:
+    - id: learning-loop
+      name: dsh-learning-loop
+      config: {}

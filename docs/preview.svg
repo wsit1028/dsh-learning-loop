@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="24" fill="#f8fafc"/>
+  <circle cx="548" cy="72" r="86" fill="#e0f2fe"/>
+  <circle cx="84" cy="300" r="66" fill="#ccfbf1"/>
+
+  <!-- User profile card -->
+  <rect x="78" y="80" width="158" height="92" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="108" cy="112" r="15" fill="#dbeafe"/>
+  <circle cx="108" cy="107" r="5" fill="#3b82f6"/>
+  <path d="M98 121c3-6 17-6 20 0" fill="#3b82f6"/>
+  <rect x="134" y="100" width="74" height="7" rx="3.5" fill="#94a3b8"/>
+  <rect x="134" y="116" width="52" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="98" y="142" width="110" height="7" rx="3.5" fill="#e2e8f0"/>
+
+  <!-- Workspace notes card -->
+  <rect x="108" y="186" width="158" height="92" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="128" y="206" width="36" height="28" rx="6" fill="#ccfbf1"/>
+  <path d="M137 214l9 6-9 6" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="176" y="208" width="68" height="7" rx="3.5" fill="#94a3b8"/>
+  <rect x="176" y="224" width="46" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="128" y="248" width="112" height="7" rx="3.5" fill="#e2e8f0"/>
+
+  <!-- Looping arrows -->
+  <path d="M246 104c58-12 96 2 128 28" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M358 112l20 16-22 11" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M268 252c46 22 94 14 128-22" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" fill="none" stroke-dasharray="2 18"/>
+  <path d="M376 214l22 14-10 24" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Skill stack -->
+  <rect x="406" y="92" width="152" height="96" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="428" y="118" width="152" height="96" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="450" y="144" width="152" height="96" rx="16" fill="#ffffff" stroke="#5eead4" stroke-width="2.5"/>
+  <rect x="470" y="164" width="38" height="38" rx="9" fill="#14b8a6"/>
+  <path d="M480 183h18M489 173v20" stroke="#ecfeff" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="520" y="166" width="62" height="8" rx="4" fill="#0f766e"/>
+  <rect x="520" y="183" width="44" height="8" rx="4" fill="#99f6e4"/>
+  <rect x="470" y="216" width="112" height="8" rx="4" fill="#ccfbf1"/>
+
+  <!-- Memory spark -->
+  <circle cx="84" cy="300" r="6" fill="#14b8a6"/>
+  <path d="M84 280v-8M68 289l-6-5M100 289l6-5" stroke="#14b8a6" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

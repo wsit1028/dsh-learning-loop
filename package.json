@@ -1,0 +1,73 @@
+{
+  "name": "dsh-learning-loop",
+  "version": "0.1.0",
+  "description": "Structured long-term memory, evidence-gated background review, reusable skills, LLM summaries, and curator lifecycle management for DeepSeek Harness agents.",
+  "type": "module",
+  "license": "MIT",
+  "author": "wsit1028",
+  "homepage": "https://github.com/wsit1028/dsh-learning-loop#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wsit1028/dsh-learning-loop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wsit1028/dsh-learning-loop/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./phase4-api": "./lib/phase4-api.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node tests/learning-loop.test.mjs",
+    "verify": "npm run check && npm test",
+    "prepublishOnly": "npm run verify"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "memory",
+    "skills",
+    "learning-loop",
+    "agent-memory",
+    "agent-skills",
+    "self-improvement",
+    "curator",
+    "hermes"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

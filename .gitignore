@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+coverage/
+.nyc_output/
+dist/
+
+# Packed artifacts and checksums
+*.tgz
+*.sha256
+
+# Logs and local environment
+*.log
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local DSH profile/plugin state that must never be committed
+.dsh/
+.learning-loop/
